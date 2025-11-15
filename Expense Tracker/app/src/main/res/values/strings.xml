@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Expense Tracker</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="expense_name_hint">Expense Name</string>
+    <string name="amount_hint">Amount (₹)</string>
+    <string name="save">Save</string>
+    <string name="total_expenses">Total Expenses: ₹</string>
+</resources>
